@@ -1,0 +1,5 @@
+{
+  "name": "Lumina AI Video",
+  "description": "A professional-grade AI video generation platform using Gemini Veo models. Create, manage, and export high-quality AI-generated videos.",
+  "requestFramePermissions": []
+}
